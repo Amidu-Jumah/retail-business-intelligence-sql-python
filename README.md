@@ -33,3 +33,19 @@ Postal codes were not guessed or replaced. Any postal-code-level reporting shoul
 ### Sales by region
 
 ![Sales by region](images/region_sales.png)
+
+### Sales by category
+
+![Sales by category](images/category_sales.png)
+
+### Sales by customer segment
+
+![Sales by customer segment](images/segment_sales.png)
+
+### Top 10 sub-categories by sales
+
+![Top 10 sub-categories by sales](images/top10_subcategory_sales.png)
+
+### Top 10 products by sales
+
+![Top 10 products by sales](images/top10_products_sales.png)
