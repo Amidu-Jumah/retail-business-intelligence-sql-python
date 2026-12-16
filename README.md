@@ -49,3 +49,7 @@ Postal codes were not guessed or replaced. Any postal-code-level reporting shoul
 ### Top 10 products by sales
 
 ![Top 10 products by sales](images/top10_products_sales.png)
+
+## SQL scripts
+
+The `sql` folder contains the SQL Server queries used to calculate overall KPIs and analyse sales performance by category, region, customer segment, year, top products, and sub-category.
